@@ -13,8 +13,8 @@ A collection of browser games I've built. Play them online or run them on your o
 
 ## Screenshots
 
-![Game One](screenshots/game-one.png)
-![Game Two](screenshots/game-two.png)
+![Game One](https://fictional-funicular-6v77vvg999qvc79w-4173.app.github.dev/))
+![Game Two] TBA
 
 ## Controls
 
